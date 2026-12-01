@@ -103,7 +103,4 @@ Secure terminal utility for **storing and retrieving passwords**, with encryptio
 
 ### 📫 Let's build something together
 
-*"Crafting solutions, one line of code at a time."*
-
-
 </div>
