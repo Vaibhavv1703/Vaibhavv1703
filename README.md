@@ -20,9 +20,8 @@ I'm a final-year **B.Tech Computer Science** student at **IIEST Shibpur** who lo
 
 ```text
 🎓 Education   →  B.Tech CS, IIEST Shibpur (2023 – present)
-💼 Experience  →  Advanced Application Engineering Intern @ Accenture (May–Jul 2026)
-🧠 Strengths   →  DSA · Dynamic Programming · Union-Find · Backtracking
-🎯 Looking for →  Backend / SDE roles
+💼 Upcoming    →  Advanced Application Engineer @ Accenture
+🧠 Strengths   →  DSA · Dynamic Programming · Backtracking
 📍 Based in    →  Kolkata, India
 ```
 
@@ -89,12 +88,10 @@ Secure terminal utility for **storing and retrieving passwords**, with encryptio
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Vaibhavv1703&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F2027" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vaibhavv1703&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F2027" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=Vaibhavv1703&theme=tokyonight&hide_border=true&background=0F2027" alt="GitHub streak"/>
 
@@ -105,5 +102,8 @@ Secure terminal utility for **storing and retrieving passwords**, with encryptio
 <div align="center">
 
 ### 📫 Let's build something together
+
+*"Crafting solutions, one line of code at a time."*
+
 
 </div>
