@@ -1,117 +1,71 @@
 <div align="center">
 
-```
-██╗   ██╗ █████╗ ██╗██████╗ ██╗  ██╗ █████╗ ██╗   ██╗
-██║   ██║██╔══██╗██║██╔══██╗██║  ██║██╔══██╗██║   ██║
-██║   ██║███████║██║██████╔╝███████║███████║██║   ██║
-╚██╗ ██╔╝██╔══██║██║██╔══██╗██╔══██║██╔══██║╚██╗ ██╔╝
- ╚████╔╝ ██║  ██║██║██████╔╝██║  ██║██║  ██║ ╚████╔╝
-  ╚═══╝  ╚═╝  ╚═╝╚═╝╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝  ╚═══╝
-```
+<img src="assets/header.svg" alt="Vaibhav Singh - CS Undergrad, Backend and Problem Solver" width="100%"/>
 
-### CS Student · Full-Stack Developer · Open Source Builder
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=600&lines=Final-year+CS+%40+IIEST+Shibpur;Backend+%26+tooling+enthusiast;900%2B+LeetCode+problems+solved;Open+to+backend+%2F+SDE+roles" alt="Typing SVG" /></a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vaibhavsingh1703)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23FF5722.svg?style=for-the-badge&logo=google-chrome&logoColor=white)](https://vaibhavv1703.github.io/)
-[![Gmail](https://img.shields.io/badge/Gmail-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vaibhavvsingh1703@gmail.com)
-[![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1351436381200715786)
+<br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=vaibhavv1703&style=for-the-badge&color=0e75b6)
-![Open to Collaboration](https://img.shields.io/badge/Open%20to-Collaboration-22c55e?style=for-the-badge)
+[![Portfolio](https://img.shields.io/badge/Portfolio-vaibhavverse.xyz-0F2027?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vaibhavverse.xyz/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaibhavsingh1703/)
+[![Email](https://img.shields.io/badge/Email-Say_Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vaibhavv1703@gmail.com)
 
 </div>
 
 ---
 
-## `whoami`
+## 👨‍💻 About Me
 
-```yaml
-name:        Vaibhav Singh
-institution: IIEST Shibpur
-degree:      B.Tech Computer Science (3rd Year)
-location:    India
-focus:       Systems · Web · Algorithms
-philosophy:  "Technology is something I can never get bored of"
-status:      Open to collaboration
+I'm a final-year **B.Tech Computer Science** student at **IIEST Shibpur** who loves turning problems into working code. I enjoy **backend work** the most: building pipelines, thinking through how a system should behave, and writing tools that do one job well. Competitive programming keeps my fundamentals sharp.
+
+```text
+🎓 Education   →  B.Tech CS, IIEST Shibpur (2023 – present)
+💼 Experience  →  Advanced Application Engineering Intern @ Accenture (May–Jul 2026)
+🧠 Strengths   →  DSA · Dynamic Programming · Union-Find · Backtracking
+🎯 Looking for →  Backend / SDE roles
+📍 Based in    →  Kolkata, India
 ```
-
-I build things at the intersection of **systems**, **the web**, and **algorithms** — from network-level tools to interactive full-stack apps. I care deeply about how things work under the hood.
 
 ---
 
-##  Tech Stack
+## 🛠️ Tech Stack
 
 <div align="center">
 
-**Languages**
-
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=flat-square&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=flat-square&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=flat-square&logo=csharp&logoColor=white)
-
-**Web**
-
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-%23339933.svg?style=flat-square&logo=node.js&logoColor=white)
-
-**Tools & Databases**
-
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?style=flat-square&logo=mysql&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=flat-square&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS%20Code-%23007ACC.svg?style=flat-square&logo=visual-studio-code&logoColor=white)
-![Vim](https://img.shields.io/badge/Vim-%23019733.svg?style=flat-square&logo=vim&logoColor=white)
+<img src="https://skillicons.dev/icons?i=cpp,java,py,android,git,github,linux,vscode&theme=dark" alt="skills"/>
 
 </div>
+
+<!-- Add the backend tools you actually use (e.g. nodejs, spring, postgres, docker) to the icon list above -->
 
 ---
 
-##  Projects
-
-<div align="center">
-
-### 🌐 [Portfolio](https://vaibhavv1703.github.io/)
-
-> *My corner of the internet — where the work speaks.*
-
-[![Visit Portfolio](https://img.shields.io/badge/▶%20%20Visit%20Portfolio-vaibhavv1703.github.io-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://vaibhavv1703.github.io/)
-
-`HTML5` `CSS3` `JavaScript`
-
-</div>
+## 🚀 Featured Projects
 
 <table>
 <tr>
-<td width="50%">
+<td width="33%" valign="top">
 
-### [tShark](https://github.com/vaibhavv1703/tShark)
-Captures SSL handshake traffic, extracts domains, categorizes them, and displays everything in a clean terminal table.
+### 🦈 Automated tShark
+Terminal-based **network packet analysis** tool with real-time monitoring and filtering of traffic.
 
-Merges repeated visits, filters out ads/tracking, and classifies by type — **social, search, ads, and more.**
-
-`Python` `tshark` `Linux` `Cybersecurity`
+[**View Repo →**](https://github.com/Vaibhavv1703/tShark)
 
 </td>
-<td width="50%">
+<td width="33%" valign="top">
 
-### [Password Tool](https://github.com/vaibhavv1703/passwordTool)
-Strength checker + encrypted vault manager, all from the terminal.
+### 🔐 Password Manager
+Secure terminal utility for **storing and retrieving passwords**, with encryption and fast search.
 
-Rates passwords, calculates entropy, estimates crack time, and stores credentials with **Fernet (AES) encryption.**
-
-`Python` `Cryptography` `Security` `CLI`
+[**View Repo →**](https://github.com/Vaibhavv1703/passwordTool)
 
 </td>
-</tr>
-<tr>
-<td colspan="2" align="center">
+<td width="33%" valign="top">
 
-###  Next Up
-Always building. Always learning. Current focus: **Algorithm implementations** and full-stack web projects. *Watch this space.*
+### 🔦 ShakeLight
+**Android** app that toggles the flashlight using accelerometer-based shake detection.
+
+[**View Repo →**](https://github.com/Vaibhavv1703/ShakeLight)
 
 </td>
 </tr>
@@ -119,21 +73,41 @@ Always building. Always learning. Current focus: **Algorithm implementations** a
 
 ---
 
-##  GitHub Stats
+## 🏆 Competitive Programming
 
 <div align="center">
-  <img width="390" src="https://github-readme-streak-stats.herokuapp.com/?user=vaibhavv1703&theme=react&border=61dafb&hide_border=true" alt="GitHub Streak"/>
-  <img width="390" src="https://github-readme-stats.vercel.app/api?username=vaibhavv1703&show_icons=true&theme=react&border_color=61dafb&hide_border=true" alt="GitHub Stats"/>
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-Max_1715-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Vaibhavv_1703/)
+[![CodeChef](https://img.shields.io/badge/CodeChef-Max_1628-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/vaibhavv_1703)
+[![Codeforces](https://img.shields.io/badge/Codeforces-Max_1289-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Vaibhavv1703)
+
+<br/>
+
+<img src="https://leetcard.jacoblin.cool/Vaibhavv_1703?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" width="95%"/>
+
 </div>
 
+---
+
+## 📊 GitHub Stats
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavv1703&layout=compact&theme=react&border_color=61dafb&hide_border=true" alt="Top Languages"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Vaibhavv1703&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F2027" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vaibhavv1703&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F2027" alt="Top languages"/>
+
+<img src="https://streak-stats.demolab.com?user=Vaibhavv1703&theme=tokyonight&hide_border=true&background=0F2027" alt="GitHub streak"/>
+
 </div>
 
 ---
 
 <div align="center">
 
-**Let's build something interesting.** &nbsp;→&nbsp; [vaibhavvsingh1703@gmail.com](mailto:vaibhavvsingh1703@gmail.com)
+### 📫 Let's build something together
+
+*"Crafting solutions, one line of code at a time."*
+
+<img src="assets/footer.svg" alt="" width="100%"/>
 
 </div>
